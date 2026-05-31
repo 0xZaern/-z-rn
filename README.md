@@ -1,2 +1,3 @@
-# -z-rn
-Building software, systems, and AI tools in public.
+# Zaern
+
+It's nothing, yet it's something.
